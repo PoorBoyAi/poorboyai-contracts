@@ -1,0 +1,21 @@
+{
+  "name": "@workspace/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "CI=true HARDHAT_DISABLE_TELEMETRY_PROMPT=true HARDHAT_TELEMETRY_DISABLED=true hardhat compile",
+    "test": "CI=true HARDHAT_DISABLE_TELEMETRY_PROMPT=true HARDHAT_TELEMETRY_DISABLED=true sh -c 'hardhat compile && hardhat test'",
+    "deploy:testnet": "hardhat run scripts/deploy.ts --network base-sepolia",
+    "validate:testnet": "hardhat run scripts/validate-testnet.ts --network base-sepolia",
+    "validate:api-testnet": "hardhat run scripts/validate-api-testnet.ts --network base-sepolia",
+    "deploy:mainnet": "hardhat run scripts/deploy.ts --network base",
+    "validate:graduation-fork": "CI=true HARDHAT_DISABLE_TELEMETRY_PROMPT=true HARDHAT_TELEMETRY_DISABLED=true HARDHAT_FORK=1 hardhat run scripts/validate-graduation-fork.ts",
+    "verify": "hardhat verify --network base"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.7",
+    "hardhat": "^2.22.18",
+    "typescript": "^5.9.3"
+  }
+}

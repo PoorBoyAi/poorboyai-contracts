@@ -1,0 +1,28 @@
+{
+  "chain": "arbitrum-sepolia",
+  "chainId": 421614,
+  "txs": {
+    "gasShareToBuyer": "0x992c75e1bdf609b82e6daff932b1bc4d444e9143558065445dec6345453e7ac0",
+    "deployFactory": "0x5c37556ea883a1b51a16681a757b4066c3dd4d14587dbcaa45f781ad1c2b8171",
+    "createToken": "0x03bde4befdc6924aa2a7072d4b87b8f31bebfdb542499cb2d50ffff6b1731e5d",
+    "approve1": "0x3da8bb0bc2ba15e83a2c356c63f9cd2fa11352389528149ac6da86683262f856",
+    "buy1": "0x2fa8cc946b726297276caca53e29ed3a1a6ab4286381250623d326b855d754fe",
+    "sell1": "0xf5a57aa3e8d5c3c600aaf4d55070f40a2129b6e1f3786aaec7784919b87ebe04",
+    "approve2": "0xc18b947396fae879092acd92507b8713fe432ebcd8312935f06246c8c85b8882",
+    "buy2": "0xa0fe799b156baadefbf1eeae0893d63043b4a7e91aee51e5d3f643476725dfa3",
+    "graduate": "0x4cf1c293c8d1413e0e03b88ba18baaefe069b7d55b8ddf6b5a6d63c30336ce28",
+    "claimGraduationPayout": "0x47e036eb5ce47fe9ea95b78b69b955442e12c00ece4f30228ed175424fa98d76",
+    "claimCreatorFees": "0x268f971284319f39ded3957274b7936284ba7355626e789e7138e0bf33d0de45"
+  },
+  "factory": "0x3805378c828CA153B2B5755a98a6dd783BBD6cC8",
+  "token": "0xB4724D461c229218711B5EA9d5297DB6000a9D13",
+  "pool": "0x70c9A062565b96C2Cdb1801Dc4998180F0282936",
+  "positionId": "4579",
+  "seedUsed": "300000",
+  "creatorShare": "200492",
+  "v3Factory": "0x248AB79Bbb9bC29bB72f7Cd42F17e054Fc40188e",
+  "poolFromV3Factory": "0x70c9A062565b96C2Cdb1801Dc4998180F0282936",
+  "positionOwner": "0x000000000000000000000000000000000000dEaD",
+  "poolLiquidity": "7068170455814870",
+  "buyerUsdcFinal": "294778"
+}

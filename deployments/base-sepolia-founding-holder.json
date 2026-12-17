@@ -1,0 +1,33 @@
+{
+  "chainId": 84532,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "params": {
+    "name": "PoorBoyAI Founding Holder",
+    "symbol": "PBFH",
+    "baseURI": "https://poorboyai.com/nft/founding-holder/",
+    "supplyCap": 298
+  },
+  "txs": {
+    "deploy": "0x5e97aa9012a974617f785a369d62dd7232ccfc10337eda8fab7b7302b642d685",
+    "mintBatch1to3": "0x6ba3639ebbc7009b18744e4c10650e784be76c7c9059d7f8c1a55c39262c3556",
+    "mintSelf4": "0xf2e1dbb95f4531a58885302b6753529a9846570f0d12a291ec0e00969b96f4ae",
+    "transferAttempt": "0x1571912992e0cd01ae44e2bfb3306b4e9f9cf547e2ff2ce057b8b053d1ef67d5",
+    "approveAttempt": "0x086e7877c8faab376a0fc0cb285f022532a6762b63e749cb90d06a2e0f1bc13c"
+  },
+  "gas": {
+    "deploy": "1029288",
+    "mintBatch3": "199983",
+    "perMintInBatch": "66661",
+    "mintSingle": "77082"
+  },
+  "collection": "0x07991b7b4701e97599946ecb75E7682cfE175f5b",
+  "finalState": {
+    "totalMinted": "4",
+    "ownerOf1": "0x000461A73d3985eef4923655782aA5d0De75C111",
+    "ownerOf4": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+    "tokenURI1": "https://poorboyai.com/nft/founding-holder/1.json",
+    "transferAttemptReverted": true,
+    "approveAttemptReverted": true,
+    "nonOwnerMintReverts": true
+  }
+}

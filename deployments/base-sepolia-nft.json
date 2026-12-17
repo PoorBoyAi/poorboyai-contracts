@@ -1,0 +1,23 @@
+{
+  "chainId": 84532,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "txs": {
+    "implementationDeploy": "0x4d07932084c14040126b906d49368623989dfa3f911f9eb24d143dc4395e0e79",
+    "factoryDeploy": "0x63177612eb7a06678419ac6f114255d4c53e6fc4b88f1eefe63cbccc9f6a75c3",
+    "createCollection": "0xfc5dcae16e122b19d5add2e6c8070201c3e3fb9ebc523f6152f518772fb95f2b",
+    "mint": "0x9022f57b617237e49190c4de3bb7ad95fa1959c4ab9f2144b47d267b65f17435",
+    "claimCreatorProceeds": "0x7a7182dca1d76ce1feafc46648df8c9944bb8ecdc0081e57ce23595e872b750e",
+    "claimPlatformFees": "0xf1d1b2e3a289416a306312cf7e5ce22084e664aef37646f27ee2d18988d39870",
+    "reveal": "0x057fcfac13fde3415f014243c886ebab8fbee51a0764cae63cb040d102dc53df"
+  },
+  "implementation": "0xFBFcfCc89F4E743Cae7731DcF37057228FAEFe74",
+  "nftFactory": "0x7b28cC8af66D429C2f5293c108C2DBCf0B9e7A8c",
+  "probeCollection": "0xF9D8e6a39D2c7A345134E0f9De2B7d44B8060904",
+  "finalState": {
+    "totalMinted": "2",
+    "creatorProceedsOwed": "0",
+    "platformFeesOwed": "0",
+    "revealed": true,
+    "tokenURI1": "https://poorboyai.pages.dev/nft/n0-probe/1.json"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "chainId": 84532,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "stakerB": "0x82a7B4A83Bc92360a9183c3b8Ca770F6D9ed06ad",
+  "txs": {
+    "rewardTokenDeploy": "0xed1ee21e0d3f71e4d05da6a46b1d8864ee42e4ca0cfcad1b5dd92ac0585192a0",
+    "rewardTokenMint": "0xde9ca2270710d152022fb6b459f44033ea623b4309e8efd80de3be5c17a5a055",
+    "vaultDeploy": "0x5bd172df18409a21dfae5ea584fe7318299d447f65cdc323ddafdec38ed89c08",
+    "approveA": "0xf32e13b12c1996a078cc7942f1559b8cd5ea84b35ea633bae1e4ff721fa349c5",
+    "stakeA": "0xdf1bd3be22a00de57ff9e10882774a194c2a08b1ee54758affb584e377211d88",
+    "approveDeposit": "0x061584eecae1376b496bf3f32a330882b90226f09fe6ad90e29e3fadf79b740f",
+    "deposit": "0x9570f96c178d4bccc410a582753b7b798cb80de14bf655b7100c474891660f72",
+    "approveB": "0x247e5f2b8957b7bcc6ce03b8b392811de3d3c50807fe3a3682e44b587314ba62",
+    "stakeB": "0x8a464875c5157d587332b037c61e93fc675276e59c584a1e345d6babbe61ba6a",
+    "claimA": "0xcebe849ebd95406c67dd5c0f793f26de991f7181082f6f7778e304915be4f894",
+    "claimB": "0xc90bd8b46c723f28d6a50e3d5e5e25abb774576e6020516678c4cb58ddb34ad6",
+    "unstakeA1": "0xc96e2411d1ea1ca8ce4d951ef14f1a7a9a1d074fe66dcc3330c4812650432054",
+    "unstakeA2": "0x0a90e3dd2a9b689d393924e64a83e62bcf4d874244303817e2fce4c987d912f8",
+    "unstakeB": "0xb98b3fa6ba78d9c9a5db845ca699a6775d56974051e2f28ad6fd67281464b6ee"
+  },
+  "phases": {
+    "receiptWiring": "done",
+    "stakeA": "done",
+    "receiptNonTransferable": "done",
+    "deposit": "done",
+    "earlyUnstakeReverts": "done",
+    "stakeB": "done",
+    "earningsVerified": "done",
+    "claims": "done",
+    "unstakes": "done"
+  },
+  "rewardToken": "0xF7E25c619fcb9bB22354600174C9d7Fb999C3685",
+  "vault": "0x00Dd1a440aFb00cc433d62878620306F637b8651",
+  "receiptToken": "0xBB0985739CdE52d3249197Ad0F93E9AD025e90EF",
+  "receiptMeta": {
+    "name": "Staked PoorBoyAI",
+    "symbol": "stPBLP",
+    "decimals": 18,
+    "vault": "0x00Dd1a440aFb00cc433d62878620306F637b8651"
+  },
+  "stakeATs": 1796709016,
+  "receiptAfterStakeA": "50000000000000000000",
+  "receiptNonTransferable": true,
+  "depositTs": 1796709024,
+  "periodFinish": 1796709624,
+  "rewardRate": "100000",
+  "earlyUnstakeReverted": true,
+  "stakeBTs": 1796709438,
+  "expected": {
+    "a": "50700000",
+    "b": "9300000"
+  },
+  "claimDeltas": {
+    "a": "50700000",
+    "b": "9300000"
+  },
+  "unstakeDeltas": {
+    "a": "50000000000000000000",
+    "b": "50000000000000000000"
+  },
+  "vaultEmptyAtEnd": true,
+  "receiptEmptyAtEnd": true,
+  "deployerEthSpent": "1765594982798"
+}

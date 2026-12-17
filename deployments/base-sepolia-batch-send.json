@@ -1,0 +1,26 @@
+{
+  "chainId": 84532,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "recipient": "0x82a7b4a83bc92360a9183c3b8ca770f6d9ed06ad",
+  "txs": {
+    "deploy": "0x92aa9e2bb51d6a568b11bb97a357391ee9150558c8f5eeb2396f174fb1b9670f",
+    "testTokenDeploy": "0x8e8a7d38405ccbdf829158655456c2169b2bb4c4a9063ceed5f716ecb4bb7622",
+    "testTokenMint": "0x9578b55d5f75d37f4996c2f1bc7c077837f67b0d48b455645f0f791894347fa8",
+    "approveW0P": "0x862a3a6464589e78dfd0f755aed6d489fbd884d45622857cf32f9f48fdc57ca3",
+    "approveBTS": "0x2396d4da9b13f95f07a62551d06c014098314e469bb35cd093552aa80bd2d408",
+    "batchSend": "0xfcf3bf30c3b5c7045e6de5a13637d009af13c30b68415ad080952720ebc1dda5"
+  },
+  "batchSend": "0x9bD7a49420Be846802f04977d47D07Ba640525F7",
+  "testToken": "0x3aB6dF008DB7DC658ca1f865d43AcA4D6a84ca5e",
+  "negativeStaticCallReverted": true,
+  "batchBlock": 68517119,
+  "checks": {
+    "recipientW0PDelta": "100000000000000000000",
+    "recipientBTSDelta": "250000000000000000000",
+    "recipientETHDelta": "200000000000000",
+    "senderW0PDelta": "-100000000000000000000",
+    "senderBTSDelta": "-250000000000000000000"
+  },
+  "allLegsVerified": true,
+  "deployerEthSpent": "205239784718197"
+}

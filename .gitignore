@@ -1,0 +1,16 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Build output
+node_modules/
+artifacts/
+cache/
+typechain-types/
+
+# Local operational state
+state/
+*.bak*

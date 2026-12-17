@@ -1,0 +1,324 @@
+{
+  "chainId": 8453,
+  "deployer": "0x82a7B4A83Bc92360a9183c3b8Ca770F6D9ed06ad",
+  "collection": "0xAfeA37f0432BC1395D47c1264592CEa5A73b4b27",
+  "params": {
+    "name": "PoorBoyAI Founding Holder",
+    "symbol": "PBFH",
+    "baseURI": "https://poorboyai.com/api/storage/launchpad/founding-holder/",
+    "supplyCap": 298
+  },
+  "txs": {
+    "deploy": "0xe4177a3b82f6c622343dcc0dc70b63050e3c18a0ee6986774207ece6fd1e6eae"
+  },
+  "gas": {
+    "deploy": "1029504"
+  },
+  "deployedAt": "2026-11-16T17:34:37.555Z",
+  "mintTxs": [
+    {
+      "fromId": 1,
+      "toId": 50,
+      "hash": "0x7682c09b51e9870c6f5d0aa005cb89db4bb4459d945ad55ab8b2bc331d8a596a",
+      "gasUsed": "2715999"
+    },
+    {
+      "fromId": 51,
+      "toId": 51,
+      "hash": "0xcb08983661bb243693bb9a65cd285785ab86546ca5ed11a64082f92ce4f23b0d",
+      "gasUsed": "84483"
+    },
+    {
+      "fromId": 52,
+      "toId": 52,
+      "hash": "0x7ba1658bc678ca377566bc01d077f32bb8011b1ff7e4f457559f6f2189784681",
+      "gasUsed": "84483"
+    },
+    {
+      "fromId": 53,
+      "toId": 53,
+      "hash": "0xf20cb675ca1ae1e18f93e2928fe6abf38f7f6cc364ef1cd13317196fbc690ede",
+      "gasUsed": "80195"
+    },
+    {
+      "fromId": 54,
+      "toId": 54,
+      "hash": "0xca7d7a9f2864ef96b4acbe36803f04448f3ba7097778f26834bedfbae536e227",
+      "gasUsed": "88624"
+    },
+    {
+      "fromId": 55,
+      "toId": 55,
+      "hash": "0x8e879f0c7d680368c1735e673c684632903c0a57e6465473e28c41884c99f213",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 56,
+      "toId": 56,
+      "hash": "0xad46e2fe0c2d155078facbfb462f364d17d94762c4a2735445bcf2a44e3024c6",
+      "gasUsed": "86335"
+    },
+    {
+      "fromId": 57,
+      "toId": 57,
+      "hash": "0x0f27defbc3204f9dd508e28a9c109a25ef36c1ae29256af8d130c0135575598e",
+      "gasUsed": "86335"
+    },
+    {
+      "fromId": 58,
+      "toId": 58,
+      "hash": "0xd599a8f7c20983efcd310ee43b3a09eb1cd1635690e60c17a028479a3884a9a7",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 59,
+      "toId": 59,
+      "hash": "0x9651b672606521eadc4eca91b6eaaff528e2e8729d51cb5f978cd410d03f73f8",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 60,
+      "toId": 60,
+      "hash": "0xa12587cb6c86c1b64a808a1183cf706fb7297472a8fd1c40f50c99eaa0529ce5",
+      "gasUsed": "86335"
+    },
+    {
+      "fromId": 61,
+      "toId": 61,
+      "hash": "0xe8aba0c347bfb162fd942fe4ef2e53a697ea2b292ecee0f413fb530ce7315198",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 62,
+      "toId": 62,
+      "hash": "0x7bcc2aff5114fcb8c03e2fa7628438c9724b5ecc2b4ffe95f48c78d294eecd5f",
+      "gasUsed": "86335"
+    },
+    {
+      "fromId": 63,
+      "toId": 63,
+      "hash": "0x92aa6a6496b3b5db654b68b28447a40c73445581d37b22a1c9b3b04a6c7a41bf",
+      "gasUsed": "88624"
+    },
+    {
+      "fromId": 64,
+      "toId": 64,
+      "hash": "0xc476bec9b38f606b0bb4e756cb87dbb7a97509a78185ea4379b5dad678937638",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 65,
+      "toId": 65,
+      "hash": "0x923a41ce4fc62fcbb04c9b138444fe9879978eacb5623d61ec4a8c07ddd8d8b2",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 66,
+      "toId": 66,
+      "hash": "0x5503748a6ae63a255db0f9959fe72a1ba056a40ee7d0b25f814b7a66f3a3c1c5",
+      "gasUsed": "83883"
+    },
+    {
+      "fromId": 67,
+      "toId": 67,
+      "hash": "0x952e84be3acc2e8768d93d7bb819de4c372e0504028c8b629e2b24629ef11622",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 68,
+      "toId": 68,
+      "hash": "0x712b6ee2e810297a584e157891ba33ebac1cbd1607d59c01a6eff49a2805024d",
+      "gasUsed": "91356"
+    },
+    {
+      "fromId": 69,
+      "toId": 69,
+      "hash": "0x5a66f5e49f12544ce74c4640bd6c7bc015423131c0278dc2a8c2e5200d181df0",
+      "gasUsed": "84483"
+    },
+    {
+      "fromId": 70,
+      "toId": 70,
+      "hash": "0xdda6d308c75e83df7e3845fbb95aaf8cce53a90992be028237a4baed354e4833",
+      "gasUsed": "86335"
+    },
+    {
+      "fromId": 71,
+      "toId": 71,
+      "hash": "0x909120388733378289c46140fca71d1be82efc0d67022b3297574d90e9291f0f",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 72,
+      "toId": 72,
+      "hash": "0x4c313f21091a993a1f4667bbeb29543bdb9289c03e383999f05d1cbb7316b521",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 73,
+      "toId": 73,
+      "hash": "0x74b4966c49f2d74b45a7dc8d2d4ae7fc8d25c2e9d8f020412f2326f48e50898f",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 74,
+      "toId": 74,
+      "hash": "0xcb795f01aa74cd6bcbe9c7c01516fc82ff228ff50ff61ebd9fe4f8ae9cbcbcd1",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 75,
+      "toId": 75,
+      "hash": "0xda4c560fa1345665990694c7135fcd3d18bdb9a77d97c9e7b409758b00d4864d",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 76,
+      "toId": 76,
+      "hash": "0x034bc2df46d68080b139c8c4ebd06192460f484cefc74c90c3d71c92298fea18",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 77,
+      "toId": 77,
+      "hash": "0x0b04dccac7f98431348cb0b84bb420ab0c83ba943eaf72e2fae4a33eb3d600c0",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 78,
+      "toId": 78,
+      "hash": "0x4a24b0cbb29a43aa636f3be0e29d7d76a10dd753356e6f2aba3c1aa8a2354565",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 79,
+      "toId": 79,
+      "hash": "0xb23a048c879da5bef9a474997ef4208976fa8920355f80c979fa94df393a39f1",
+      "gasUsed": "86335"
+    },
+    {
+      "fromId": 80,
+      "toId": 80,
+      "hash": "0xc4c82b77f37a66cbd8b1a0d3be345903f895b059ae6777fb117550711790ff5e",
+      "gasUsed": "80195"
+    },
+    {
+      "fromId": 81,
+      "toId": 81,
+      "hash": "0xffbf59afeaa894054924d0f857515c70b36f1e1e67c1b187f80224d62ff0ce4c",
+      "gasUsed": "88624"
+    },
+    {
+      "fromId": 82,
+      "toId": 82,
+      "hash": "0x76cef9acb5c96ad19e5349895399e6fd463feb21658ca59443b2daa821e2899a",
+      "gasUsed": "88624"
+    },
+    {
+      "fromId": 83,
+      "toId": 83,
+      "hash": "0xd934d0b8f5ce97f8f056ca8b8baf7c0eb0ccd4c7b25b79fa434094a906c214f1",
+      "gasUsed": "84483"
+    },
+    {
+      "fromId": 84,
+      "toId": 84,
+      "hash": "0x5d06c223d4132b53170bbcdab1f3ca9bcfe48b7c52f9a8cb90394ef9b3aa7b77",
+      "gasUsed": "80207"
+    },
+    {
+      "fromId": 85,
+      "toId": 85,
+      "hash": "0x72a78f4987a6f7b123bcab6ddeb396821d7d3d59527eabc1a92af11e4bb32d02",
+      "gasUsed": "84483"
+    }
+  ],
+  "skipRun": {
+    "at": "2026-11-16T17:59:18.021Z",
+    "skipped": [
+      {
+        "line": 86,
+        "wallet": "0x499f9f464c9a652dfc142662e7468f7b392b77a0"
+      },
+      {
+        "line": 99,
+        "wallet": "0x4f82e73edb06d29ff62c91ec8f5ff06571bdeb29"
+      },
+      {
+        "line": 100,
+        "wallet": "0x51c230951b82dbf7b8696b6fcd2be199cc10779f"
+      },
+      {
+        "line": 134,
+        "wallet": "0x76ee915cd2eb0767207e82c8e875df7df32c1b32"
+      },
+      {
+        "line": 161,
+        "wallet": "0x8fe83dab1d17185f091569b440b9e3c7ead1453d"
+      },
+      {
+        "line": 245,
+        "wallet": "0xd2cd207369a7158f4e4e8c8b8581373c792fe1bf"
+      },
+      {
+        "line": 253,
+        "wallet": "0xd8b2ee0e0b35f0cf26d532022e7d98c5103842aa"
+      },
+      {
+        "line": 261,
+        "wallet": "0xe042577efddd604fef11a034b28cc4bbbafdbc93"
+      },
+      {
+        "line": 272,
+        "wallet": "0xed5ea2797a9f6b63f9f1ebed0d1ab5736e63931b"
+      }
+    ],
+    "reason": "ERC-721 receiver rejected (contract wallet / 7702 delegate without receiver hook); skipped per Rowdy's tap 2026-11-16",
+    "batches": [
+      {
+        "fromId": 86,
+        "toId": 135,
+        "hash": "0x5600d449270b205a4717ff13e1999c57c9823e9b3880ab43f4ddf47c3989c3a1",
+        "gasUsed": "2693906"
+      },
+      {
+        "fromId": 136,
+        "toId": 185,
+        "hash": "0x1cbf5fc4b3109c27a7a4eec6e4accf9fec6bd78fd24e68d21adc2b7cc595fb65",
+        "gasUsed": "2701195"
+      },
+      {
+        "fromId": 186,
+        "toId": 235,
+        "hash": "0xdb4f4d5327b006282295e92692c6b63d0b0e1b9fb22f860bc158d03f41e791a1",
+        "gasUsed": "2690241"
+      },
+      {
+        "fromId": 236,
+        "toId": 285,
+        "hash": "0x31cc182f14049d7a564afa337fd08d90f4f056b879b4bbbbcc3d5881a839a25e",
+        "gasUsed": "2690824"
+      },
+      {
+        "fromId": 286,
+        "toId": 289,
+        "hash": "0xd05f3b70790f592a5a0fb3cfefd103c1351fbdb30480660f2b94260f08263001",
+        "gasUsed": "241843"
+      }
+    ],
+    "complete": {
+      "at": "2026-11-16T17:59:24.776Z",
+      "totalMinted": 289,
+      "tokenURILast": "https://poorboyai.com/api/storage/launchpad/founding-holder/289.json"
+    }
+  },
+  "rowdyTestMint": {
+    "at": "2026-11-17T23:14:00Z",
+    "tokenId": 290,
+    "to": "0x1a21fac572791834c8b3deedc918467a8f3ec8ad",
+    "toLabel": "Rowdy's personal Coinbase smart wallet (wallet #1)",
+    "hash": "0x96c834242ff8bdaaedec8923b4b0b98a2dbc49dc4b488979e94afb248853a036",
+    "block": 58833719,
+    "reason": "Rowdy's order 2026-11-17: visibility test \u2014 does the badge show up in his wallet. Minted by Digi from the cold wallet (owner). totalSupply 289 -> 290; cap 298, 8 slots remain."
+  }
+}

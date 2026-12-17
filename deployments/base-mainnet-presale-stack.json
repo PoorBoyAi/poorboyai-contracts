@@ -1,0 +1,16 @@
+{
+  "chainId": 8453,
+  "deployer": "0x82a7B4A83Bc92360a9183c3b8Ca770F6D9ed06ad",
+  "tokenFactory": "0x953a8f76a2f190caaA9A35EC0655d9278136c834",
+  "presaleImplementation": "0x5A63105f72f8922421f44d9dA3aAcEC17CC049df",
+  "presaleFactory": "0x99C5f7BFA6951EdcCaFdc35CF3f2d9b355EDDE2A",
+  "txs": {
+    "deployPresaleImpl": "0x0bb29fc32b9016e2986dac2cd3080a9af5823c49a2aab8c43e9cdca265783cf0",
+    "deployPresaleFactory": "0x355b976dcff82881ab0604a6da7635b7c93ae2da11b872478cb003eef37ec9ba"
+  },
+  "implRuntimeBytes": 10447,
+  "implRuntimeIdenticalToSepolia": true,
+  "sepoliaImpl": "0x14D0ecf6b464532F5ED7Cd069c55313863B3a9D6",
+  "cloneCodehash": "0x006530a8d5e5bad4b8078e547638514d15a840a29071beefc7a5495d42b27430",
+  "armed": false
+}

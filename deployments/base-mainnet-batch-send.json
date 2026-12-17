@@ -1,0 +1,11 @@
+{
+  "chainId": 8453,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "txs": {
+    "deploy": "0xba62acc3027d636283a3b30e68e6c235473780b9a29a046297765f1e091132a4"
+  },
+  "note": "Deploy + verify only. No batch sent.",
+  "batchSend": "0x93671ACcDe20934725d007e9179D13b6652d93CD",
+  "deployBlock": 67499010,
+  "runtimeMatchesArtifact": true
+}

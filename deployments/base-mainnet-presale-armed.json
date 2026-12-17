@@ -1,0 +1,18 @@
+{
+  "armed": true,
+  "armedAt": "2026-12-14T18:40:05.596Z",
+  "tokenFactory": "0x953a8f76a2f190caaA9A35EC0655d9278136c834",
+  "presaleFactory": "0x99C5f7BFA6951EdcCaFdc35CF3f2d9b355EDDE2A",
+  "presaleImplementation": "0x5A63105f72f8922421f44d9dA3aAcEC17CC049df",
+  "cloneCodehash": "0x006530a8d5e5bad4b8078e547638514d15a840a29071beefc7a5495d42b27430",
+  "txs": {
+    "setPresaleFactory": "0xc0ec17d1d87e452c4fdbe46f03aedc8415ba8d3016a8bdb9f3a3fab45e4c9b79",
+    "setPresaleCloneCodehash": "0x0fe3a2216df2caee94dfdc74eeb9734c642a605a1319b1c4eea472e5914d3c43"
+  },
+  "sepoliaLifecycle": {
+    "contribute": "0xded46c231481c4e9c688edb9ea015b8be2a0400b455d42eb04816b63524a00bd",
+    "finalize": "0xda207ce8532bd76c93fa7baa0981fef3d12d7ac6a3ed9b2d0ef295641654511c",
+    "claim": "0x3f629a80403ea949ee09357b0939b624e1e18786021797b2316c80867906e740"
+  },
+  "probe": "PBTokenFactory: no presale declared"
+}

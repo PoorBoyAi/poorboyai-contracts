@@ -1,0 +1,45 @@
+{
+  "chainId": 8453,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "txs": {
+    "deploy": "0xc9c2df5a81255d8e899188b50bf2d4f730e03829b44a553d8a75074cb118e591"
+  },
+  "stakeToken": "0xfaecc885ab4a4604ac0d751bc911276d58276b44",
+  "rewardToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "lockDuration": "2592000",
+  "perWalletCap": "100000000000000000000000",
+  "totalCap": "1000000000000000000000000",
+  "sourceSha256": {
+    "vault": "265690d1431fa7527abed57e5c4cb90154727e2f896dbf736004d41279ec03b2",
+    "receipt": "762b5c5f0302742110998653b09684e05c8da2794093f3ec9141ed216a5b1f87"
+  },
+  "deployBlock": 67597181,
+  "vault": "0x10a455D461867357c30b73332839c385995eDEB3",
+  "receiptToken": "0x39888960A1Fb8077e572B65ecfe0554b415A1af8",
+  "readBack": {
+    "stakeToken": "0xFAECc885aB4A4604AC0d751bC911276D58276b44",
+    "rewardToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "lockDuration": "2592000",
+    "perWalletCap": "100000000000000000000000",
+    "totalCap": "1000000000000000000000000",
+    "owner": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+    "totalStaked": "0",
+    "stakesPaused": false,
+    "receiptToken": "0x39888960A1Fb8077e572B65ecfe0554b415A1af8",
+    "receiptName": "Staked PoorBoyAI",
+    "receiptSymbol": "stPBLP",
+    "receiptDecimals": 18,
+    "receiptVault": "0x10a455D461867357c30b73332839c385995eDEB3",
+    "receiptTotalSupply": "0",
+    "receiptTransferReverts": true,
+    "receiptApproveReverts": true
+  },
+  "runtimeBytes": 8702,
+  "runtimeCheck": {
+    "method": "immutable-aware byte diff vs artifact deployedBytecode",
+    "vaultDiffRanges": 16,
+    "receiptDiffRanges": 3,
+    "note": "Every differing byte sits in an immutable slot (artifact zero placeholder) and equals an expected immutable value; all other bytes identical."
+  },
+  "verified": true
+}

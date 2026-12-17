@@ -1,0 +1,23 @@
+{
+  "chainId": 84532,
+  "route": 1,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "presaleImplementation": "0xc27472429295Da59011D7DE5C6bEB57FB120d53d",
+  "variantFactory": "0x871F2ebcf40762f60685a6B95e24c04377c5A93D",
+  "productionFactory": "0xDcBde31F2D9284640657851B4C3E3A805360334f",
+  "ps0PresaleFactory": "0x5f39dAC240359F84DDe79839eC3c55F1d6F7e4f2",
+  "presaleFactory": "0x18ACaEac91f54EFe398759f5f30165c4FD3F349a",
+  "txs": {
+    "presaleFactoryDeploy": "0x48f57f52d269eef787c4a3e6608fb394fce67f756fce40133734590928c3b30b"
+  },
+  "finalState": {
+    "tokenFactory": "0x871F2ebcf40762f60685a6B95e24c04377c5A93D",
+    "presaleImplementation": "0xc27472429295Da59011D7DE5C6bEB57FB120d53d",
+    "owner": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+    "feeBps": "300",
+    "totalPresales": "0",
+    "productionPresaleFactory": "0x0000000000000000000000000000000000000000",
+    "variantPresaleFactory": "0x5f39dAC240359F84DDe79839eC3c55F1d6F7e4f2"
+  },
+  "deployerBalanceAfterEth": "0.074743811673583877"
+}

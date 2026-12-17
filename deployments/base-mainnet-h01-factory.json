@@ -1,0 +1,32 @@
+{
+  "purpose": "H-01 patched PBTokenFactory (PB-REV-2026-001 addendum)",
+  "chainId": 8453,
+  "deployer": "0x82a7B4A83Bc92360a9183c3b8Ca770F6D9ed06ad",
+  "oldFactory": "0x57cd2B67e266945A028f013a60dCaf7E66A67A7D",
+  "newFactory": "0x953a8f76a2f190caaA9A35EC0655d9278136c834",
+  "runtimeMatchesArtifact": true,
+  "runtimeBytes": 23739,
+  "txs": {
+    "deploy": "0x400ec1a9a473d44b01d77376827048a899fd3d23c4f4397140bea3d4ed7193ab",
+    "setLaunchFeeWei": "0x4fdf40ffc328ae043fa5de00b4359e68280dfdea8cf62d4939390bb8e366b4f3",
+    "setGraduator": "0x67e7fdecef10a911fd6eda7687bfe190b924c478526a3ce262a165da2402d5c6",
+    "setGraduationRecipient": "0xd0a0b645418f42d777806012204441a06c761335973ef8db3dfde0186fbeb431"
+  },
+  "newConfig": {
+    "owner": "0x82a7B4A83Bc92360a9183c3b8Ca770F6D9ed06ad",
+    "launchFeeWei": "553000000000000",
+    "graduator": "0xFE0312da11379e8e310a46303013a7E493845e64",
+    "graduationRecipient": "0x5f4c52E1502166674C421b3220C80F4fCd0979D7",
+    "presaleFactory": "0x0000000000000000000000000000000000000000",
+    "presaleFactoryLocked": false,
+    "presaleCloneCodehash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "oldConfig": {
+    "owner": "0x82a7B4A83Bc92360a9183c3b8Ca770F6D9ed06ad",
+    "launchFeeWei": "553000000000000",
+    "graduator": "0xFE0312da11379e8e310a46303013a7E493845e64",
+    "graduationRecipient": "0x5f4c52E1502166674C421b3220C80F4fCd0979D7",
+    "presaleFactory": "0x0000000000000000000000000000000000000000"
+  },
+  "deployerBalanceAfter": "0.003934347069294228"
+}

@@ -1,0 +1,26 @@
+{
+  "chainId": 8453,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "txs": {
+    "deploy": "0xfdb756c186dc6611e36fc8e925524794d15ca69186f1a952d780875d1f23fc08"
+  },
+  "stakeToken": "0xfaecc885ab4a4604ac0d751bc911276d58276b44",
+  "rewardToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "lockDuration": "2592000",
+  "perWalletCap": "100000000000000000000000",
+  "totalCap": "1000000000000000000000000",
+  "vault": "0x3805378c828CA153B2B5755a98a6dd783BBD6cC8",
+  "deployBlock": 67499019,
+  "readBack": {
+    "stakeToken": "0xFAECc885aB4A4604AC0d751bC911276D58276b44",
+    "rewardToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "lockDuration": "2592000",
+    "perWalletCap": "100000000000000000000000",
+    "totalCap": "1000000000000000000000000",
+    "owner": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+    "totalStaked": "0",
+    "stakesPaused": false
+  },
+  "runtimeBytes": 8081,
+  "verified": true
+}

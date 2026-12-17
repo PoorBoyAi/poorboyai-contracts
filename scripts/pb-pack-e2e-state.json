@@ -1,0 +1,13 @@
+{
+ "chainId": 84532,
+ "collection": "0x044AF4309cf51691F08ECA7dfe5AaEeE454b1Caf",
+ "createTx": "0xa0c15337897f13f82b3cea7e271e22d73ce0999586222af05fd68f352e814d17",
+ "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+ "factory": "0x7b28cC8af66D429C2f5293c108C2DBCf0B9e7A8c",
+ "mintPriceWei": "100000000000000",
+ "packSize": 5,
+ "fundTx": "0x487d4bf7dbc8bfd90d0d9f45dcd19f5e05c89a8c51ac25fc68f4207252acd8f6",
+ "mintTx": "0xe03ef0c4f3c94700b615c8950edf836d788f395da70d3c20677947a6d19b813f",
+ "buyer": "0x10E655EA2F4508bafCC298e6a58C057aB1A30BEF",
+ "mintTx2": "0xdb299480dd914cf46dceb0af22f2661a64ef141710f1f89e3b6ecf2c1ed7f489"
+}

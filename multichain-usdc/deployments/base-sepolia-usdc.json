@@ -1,0 +1,27 @@
+{
+  "chain": "base-sepolia",
+  "chainId": 84532,
+  "txs": {
+    "deployFactory": "0xacbdabfccf7f6b350808b318e5ee6df82740cdef9391ba9e71420e438e34c623",
+    "createToken": "0xcb3c1a7b98e87b1d13a94b1e2a9ba969ea85d0c124a329f7a51f5cd06d75a316",
+    "approve1": "0xe90b1f3552a2748e26025860879e6c44631e7f7fc0059ac1387f2e298787d072",
+    "buy1": "0xf5bcd851f46ae03e58f4cdcdd110102e2f81fda2f928f93034850e7db247ab43",
+    "sell1": "0x336833258d25127d9c13ce6a90671f7308d4e0aceea7029d6cafc1fc95c49b28",
+    "approve2": "0x8a77b0748a14cfb21ae58f906de976407cb431e9ccbd8eade71980cd37e18b3e",
+    "buy2": "0x1dcb83f04a67e137ccbb04b3d37503e7d6cbaa7e148199cc1b5c62b5b4d17556",
+    "graduate": "0x1d1303c3b925858f13897981db99c2331ad17ae78b12ba8817129df92982ad67",
+    "claimGraduationPayout": "0x3a8163fe2a5d4b3385cfd1dba4bf07b9ae40b1ef914ca5a6adbeddbe9edf4533",
+    "claimCreatorFees": "0xa3f169cee660e86ebe1a0b6090486954cffaf28ac95d37804fd08a1460f3ef93"
+  },
+  "factory": "0xE2BA613aCf981C0bd0785e24b02D2F5234030D69",
+  "token": "0x22E61d3b32FEa8d08DA8e99981e9bF409Bab3291",
+  "pool": "0xa4435Cb5cAC4187FED70cEfd77Ec99244c48dfa3",
+  "positionId": "88371",
+  "seedUsed": "600000",
+  "creatorShare": "300492",
+  "v3Factory": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
+  "poolFromV3Factory": "0xa4435Cb5cAC4187FED70cEfd77Ec99244c48dfa3",
+  "positionOwner": "0x000000000000000000000000000000000000dEaD",
+  "poolLiquidity": "10442324334968453",
+  "buyerUsdcFinal": "2425948"
+}

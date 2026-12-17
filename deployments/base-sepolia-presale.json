@@ -1,0 +1,27 @@
+{
+  "chainId": 84532,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "txs": {
+    "tokenFactoryDeploy": "0x8cdbb2fa0bb2bd055aa4c6970fcd18dfcbe884f91edf90ea8926d89c36d0c9ab",
+    "presaleImplementationDeploy": "0x1c294cf0faffa0bc393b2bf5098fe43b1e1b1e41a3cf6a61c66305961770fca8",
+    "presaleFactoryDeploy": "0x034fbfb3da0954591a043f92e1b3d9f45d3112190655b182c4584d6832853a9f",
+    "setPresaleFactory": "0x0cfecf60a3d0668d9cdf25a3f6f422beed77313fbdfba70b6343d87672b4cead",
+    "createTokenWithPresale": "0xf44ea0355c5afac55e8b8d5ede4157bc35b8866dd99b078d34fbb25ef775c8de",
+    "deployPresale": "0x355f8da45fc18dc490dd21c7d3810879613c59e0f5b3d745594282df5ab0671e"
+  },
+  "tokenFactory": "0x58D4071DAF145796EF46226e20b70828EfBa4EAA",
+  "presaleImplementation": "0xc27472429295Da59011D7DE5C6bEB57FB120d53d",
+  "presaleFactory": "0x5f39dAC240359F84DDe79839eC3c55F1d6F7e4f2",
+  "probeToken": "0xc01C92f36382f555dfe1591415b21a884A354380",
+  "cloneDeployGas": "532010",
+  "presaleClone": "0xd2889A93a26D1a9Bb24ffa5b09537FCF15db44Dc",
+  "finalState": {
+    "factoryCloneMatches": true,
+    "presaleFactoryLocked": true,
+    "presaleReserved": "200000000000000000000000000",
+    "tokenReserve": "800000000000000000000000000",
+    "cloneFeeBps": "300",
+    "cloneConfigHashMatches": true,
+    "cloneHardCapWei": "536500000000000000"
+  }
+}

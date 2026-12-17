@@ -1,0 +1,78 @@
+{
+  "kind": "pb-token-factory-v2-sepolia-rehearsal",
+  "network": "base-sepolia",
+  "chainId": 84532,
+  "scale": "production terms / 1000",
+  "terms": {
+    "graduationThresholdWei": "6932673483776117",
+    "poolSeedWei": "4200000000000000",
+    "virtualEthWei": "1073000000000000",
+    "productionThresholdWei": "6932673483776117526",
+    "productionSeedWei": "4200000000000000000",
+    "productionVirtualWei": "1073000000000000000"
+  },
+  "factory": "0xFd4923f46CFf68AC74f319eF5A4A22141a5622e6",
+  "token": "0xC330AdEEc01a5C050B409337ed8B693349E4A028",
+  "roles": {
+    "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+    "creator": "0x7cCc8AAF59e6fF22d6657A8563EC8FffB17Ba0c7",
+    "buyer1": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+    "buyer2": "0x5f4c52E1502166674C421b3220C80F4fCd0979D7",
+    "graduateCaller": "0xFE0312da11379e8e310a46303013a7E493845e64"
+  },
+  "firstRunNote": "First run completed every on-chain step through the creator claim, then halted on a claim-accounting assert that ignored the OP-Stack L1 data fee (94 wei). This resume pass re-proved all state from chain and finished the remaining checks.",
+  "txs": {
+    "strangerTopUp": "0x0cf76cd24a5bafbb90448e946c438d8173ef745740edef5fba2ddc3242d13794",
+    "factoryDeploy": "0xb7ff7680300eacf615725e06d054031e21dd527a7dc74762df1664fccb669725",
+    "createToken": "0xaf945f86c8de9ec3dc4d754f313bd5f3ee0bf295c48028c443b2937a366bb236",
+    "graduate": "0x780bb23762b902f384577ecee4cff7b1ab2bb334f406cb88f220ad3cef3be7b3",
+    "buy1": "0xf9384d395d58663031d3b57831cb147e77d0311d16a0216ad952a675155a494d",
+    "buy2": "0xa875f3c7f815641507030b88f0c7806f870aa583e1e24138b68d9df149e4dd40",
+    "claimGraduationPayout": "0xd59eb9631051932a078118ba383b9ee30ea1fc451ee788515fdda28454af05e0",
+    "createGuardedToken": "0x81b65245800137020ec0b42ec75ad6ade0893c90bddfb1fe229bd3029dba6f1e",
+    "guardBuy1": "0x9877d26e62dff4b22e9b0dd9be629d5523a5e16d607e36e36a6bbef159ced362",
+    "guardBuyAfterCooldown": "0xee72c80225e759fede80cd220f334281d8a535ff74d5d384f21528d73654477f"
+  },
+  "checks": {
+    "factoryState": "graduated; reserves zeroed; pool + position recorded",
+    "split": {
+      "reserveWei": "7190500000000000",
+      "seedDesiredWei": "4200000000000000",
+      "seedUsedWei": "4199999999999960",
+      "seedDustWei": "40",
+      "creatorShareWei": "2990500000000040",
+      "identity": "seedUsed + creatorShare == reserve (exact)"
+    },
+    "lpBurn": {
+      "ownerOf": "0x000000000000000000000000000000000000dEaD",
+      "liquidity": "738486380841712769178",
+      "fee": 10000
+    },
+    "pool": {
+      "address": "0xB6ddDEabcD3ec0550EE609C9D4024bD3ceD8F984",
+      "liquidity": "738486380841712769178",
+      "wethBalanceWei": "4199999999999960",
+      "tokenBalanceWei": "129848127306831245840136098",
+      "tokenDustLeftInFactoryWei": "4278",
+      "sqrtPriceX96": "13930694999023363118886224655795756"
+    },
+    "creatorClaim": {
+      "amountWei": "2990500000000040",
+      "to": "0x7cCc8AAF59e6fF22d6657A8563EC8FffB17Ba0c7",
+      "tx": "0xd59eb9631051932a078118ba383b9ee30ea1fc451ee788515fdda28454af05e0",
+      "owedAfter": "0"
+    },
+    "terminalState": "buys revert; second graduation reverts"
+  },
+  "guardedToken": "0x115F3Cf8390b9C8f0E099C7a5D25B16f2c4f4F59",
+  "guards": {
+    "token": "0x115F3Cf8390b9C8f0E099C7a5D25B16f2c4f4F59",
+    "maxWalletBps": 1000,
+    "cooldownSeconds": 45,
+    "firstBuyTokensWei": "43885052350189351748719092",
+    "cumulativeGuardedTokensWei": "84080239009816474605207000",
+    "cooldownRevert": true,
+    "capRevert": true
+  },
+  "completedAt": "2026-11-17T07:25:49.914Z"
+}

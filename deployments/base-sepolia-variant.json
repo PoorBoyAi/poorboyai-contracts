@@ -1,0 +1,62 @@
+{
+  "chainId": 84532,
+  "network": "base-sepolia",
+  "variantNote": "REHEARSAL ONLY. Separately-named PBTokenFactoryVariant; production factory 0xDcBde31F2D9284640657851B4C3E3A805360334f untouched. Threshold 0.01 ETH vs production 4.2 ETH. Existing Sepolia locker reused.",
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "variantFactory": "0x871F2ebcf40762f60685a6B95e24c04377c5A93D",
+  "lockerReused": "0x93671ACcDe20934725d007e9179D13b6652d93CD",
+  "productionFactoryUntouched": "0xDcBde31F2D9284640657851B4C3E3A805360334f",
+  "txs": {
+    "variantDeploy": "0x691634a3d8da0028e886243f6225ef421440d9a3de63c0e0d18c319f992c841b",
+    "setGraduator": "0x89fa6138006f267d24898003ab42b5b813fdb9276376b7b36ed98cbb1eb543ad",
+    "setGraduationRecipient": "0x38c759d9746d5fc81c0167fcf3233acc3f5b5df58bd322fa7a4381c0ad9b50e6",
+    "createToken": "0x70f232895ebe698326eb6faf3452fddd85726b156f541de768de707601279de8",
+    "buy": "0x4495629765d2e09b4b7be9577c0bc3627ad6b1a06f61fd563b149fb27e509f9b",
+    "settlementGraduator": "0xfa0f26868d3069c873ab73f7bfa52c310c4e0ed03399c4abc22f425c78912db8",
+    "poolCreate": "0xff5eb1250269617dddcbc7436937519761069f82d0795b0a94d783c25f4a924a",
+    "mintMain": "0xb3d0697150c47665214e0f40da3890b5bdb83ca838032e542f6b81d3b7b5dde8",
+    "lockMain": "0x33f45f8963efb2ea8582b94443352291cdbfbe109e3c46ac3766122063c025fe",
+    "mintCreator": "0x6b3a797a208eb9a63387c76329312e720d0220d7600ddfee04b6ed0a914c9cac"
+  },
+  "blocks": {
+    "variantDeploy": 52134170,
+    "setGraduator": 52134175,
+    "setGraduationRecipient": 52134179,
+    "createToken": 52134865,
+    "buy": 52134875,
+    "settlement": 52135006,
+    "poolCreate": 52135012,
+    "mintMain": 52135040,
+    "lockMain": 52135260,
+    "mintCreator": 52135318
+  },
+  "variantThresholdWei": "10000000000000000",
+  "graduator": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "graduationRecipient": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "rehearsalToken": "0xa9Fac5Aa8Df4E8502D3c6Fd8076D887d3F2797a3",
+  "tokenName": "Variant Rehearsal (VREH)",
+  "settled": {
+    "ethWei": "10047000000000000",
+    "tokenWei": "990723394275594687949830432"
+  },
+  "buyGrossWei": "10200000000000000",
+  "pool": "0x4f4473E535F3C0482E0381152EC9B271161c7a19",
+  "poolFeeTier": 10000,
+  "mainPositionTokenId": "83566",
+  "creatorPositionTokenId": "83567",
+  "creatorSliceBps": 1000,
+  "lockDays": 180,
+  "unlockTime": 1808904518,
+  "mainPositionOwner": "0x93671ACcDe20934725d007e9179D13b6652d93CD",
+  "creatorPositionOwner": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "workerStateFile": "contracts/state/variant-grad-state.json",
+  "indexerScratchFile": "contracts/state/variant-indexer-scratch.json",
+  "firstLockAttempt": {
+    "result": "REVERTED, no tx spent",
+    "reason": "PBLiquidityLocker: lock below minimum duration - exact-180d unlock vs later lock-block timestamp (live-chain race, masked on forks)",
+    "fix": "graduation-worker-lib.ts lock unlockTime += 3600s buffer; lock then succeeded on resume, unlock >= now+180d"
+  },
+  "deployKeyBalanceStartETH": "0.015162524404479253",
+  "deployKeyBalanceEndETH": "0.004891923384696312",
+  "balanceNote": "Balance drop is mostly the 0.010047 settled ETH pooled as WETH (LP value via NFTs), not spend; total gas for the whole rehearsal ~0.00007 ETH."
+}

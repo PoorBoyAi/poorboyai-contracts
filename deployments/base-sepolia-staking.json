@@ -1,0 +1,53 @@
+{
+  "chainId": 84532,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "stakerB": "0x82a7B4A83Bc92360a9183c3b8Ca770F6D9ed06ad",
+  "txs": {
+    "rewardTokenDeploy": "0x7f49a9be4a716af1c056b6c876c665e47584c2591ca23dbfbb1429a2da00cf57",
+    "rewardTokenMint": "0x93ee3526d05e281edf0dc215e03f9a1902d6df3d9505f9ad60b74fd76453ba50",
+    "vaultDeploy": "0x6396544be416b40816b0a7edacbe74d94b54e78825a9cd7cb0fddd1dc657555c",
+    "fundB": "0x39561bab83ebf4405502bb8a126d38ca9b8598ba8d0ec4e9b361d1516a807e84",
+    "approveA": "0xbdee630c1abe66019d5eae549d782d5c913d27d99cbec67d48255029eaeda350",
+    "stakeA": "0x75058f5f2207a76cbe6925d3c458e3ccbdb955d3d22bc890c9e8dd07eb4052c1",
+    "approveDeposit": "0x9d7041c3594ee8dc572966f3d219eb05256724c9f0ef6b4f19a075f7e968cf29",
+    "deposit": "0xcafb8b813c4bf6ac8e4c6ce9add7f95f599e016e2ee6192d82826d99eea96bc5",
+    "approveB": "0x87510a2c3ea5cae3d8a16675bfff693fbbfb6e7773bbebdc1094585112365485",
+    "stakeB": "0x78a7309fbc996065688472e203f88b327b79a7062bccd4dae72f93fb44ff86e9",
+    "claimA": "0x9a506af4995a7649117070b749b1ec1ec133711dbdbbf0716ec0e2a0a5aef941",
+    "claimB": "0xc0095ee8beb7d0d5fce5d569b0e97be00a8879b475f7dfbba040acb51164fd27",
+    "unstakeA": "0xa8b1a907ad9b519853c8851f489868b5dd111adf595cc3081a49fb1b1fe0edb1",
+    "unstakeB": "0xb78cfb6de5db3c4a88ef551460cda594f0112c2baf6138cd7ca0b179e3849f39"
+  },
+  "phases": {
+    "fundB": "done",
+    "stakeA": "done",
+    "deposit": "done",
+    "earlyUnstakeReverts": "done",
+    "stakeB": "done",
+    "earningsVerified": "done",
+    "claims": "done",
+    "unstakes": "done"
+  },
+  "rewardToken": "0x94Fab783B8b7636B39545dCB197ef3467A9c0785",
+  "vault": "0xC73674D4C072f90D1dcC45981D16575F52Fdcff0",
+  "stakeATs": 1796628803,
+  "depositTs": 1796628812,
+  "periodFinish": 1796629412,
+  "rewardRate": "100000",
+  "earlyUnstakeReverted": true,
+  "stakeBTs": 1796629108,
+  "expected": {
+    "a": "44800000",
+    "b": "15200000"
+  },
+  "claimDeltas": {
+    "a": "44800000",
+    "b": "15200000"
+  },
+  "unstakeDeltas": {
+    "a": "50000000000000000000",
+    "b": "50000000000000000000"
+  },
+  "vaultEmptyAtEnd": true,
+  "deployerEthSpent": "1019157398232192"
+}

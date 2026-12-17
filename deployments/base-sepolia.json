@@ -1,0 +1,24 @@
+{
+  "chainId": 84532,
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "txs": {
+    "factoryDeploy": "0xa4390cebcf2153ccc40a3465b1ea9b651c5a463b9ef060d09eb04eb5c48a8d29",
+    "lockerDeploy": "0x7cd7c94dcec39c6a6877c1e6cd3c892aec249ea4b824f04dd3000ae8027fc29e",
+    "setGraduator": "0x60765cccf90d631a353107502fa105059d8e4a24480839bd277150b2ca956ede",
+    "setGraduationRecipient": "0x9ff783a62021314b4be535c5c209131278bfcf5e97237eaacf5070cce1e77849",
+    "createToken": "0x2be3875ca0cb2c06496fea0d94f526d263d338012edcfe6b9b5f12049b6755d4",
+    "buy": "0x475841d36d63b7978b8db6510a352248253babf900827ca1b6f77f96cd041304",
+    "sell": "0x902f41c92acf157009f1bf03298a0d7bbf84889c90d805ceaf4776f2aeaba7e1",
+    "claimCreatorFees": "0xd755c5b235f7d14de9d8d93c1992678ce9de3587bb6da57cdcf80ced2c7bc4a5"
+  },
+  "factory": "0xDcBde31F2D9284640657851B4C3E3A805360334f",
+  "locker": "0x93671ACcDe20934725d007e9179D13b6652d93CD",
+  "probeToken": "0x87aA2fC56AE766199338A1a0d1666A991E2774Ef",
+  "finalState": {
+    "ethReserve": "4902497854674490",
+    "tokenReserve": "995451816964491850210093734",
+    "platformFeesAccrued": "149475021453255",
+    "creatorFeesOwed": "0",
+    "graduated": false
+  }
+}

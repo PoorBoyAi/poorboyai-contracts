@@ -1,0 +1,17 @@
+[
+ {
+  "name": "PBTokenFactory",
+  "address": "0x57cd2b67e266945a028f013a60dcaf7e66a67a7d",
+  "guid": "rl6jd2nexbzkivje4a2nedpvcm4ffsqkznjwhdq5gce8zummst"
+ },
+ {
+  "name": "PBLiquidityLocker",
+  "address": "0xB49780a46339DeD5af83927b575Bd62135838b61",
+  "guid": "cssuldnb7sy8yvmemklnxrkwx3zgmh1hnmqxsvbxzx6y79d8lj"
+ },
+ {
+  "name": "PBToken",
+  "address": "0xfaecc885ab4a4604ac0d751bc911276d58276b44",
+  "guid": "yqiufrzcdgjq3d2kzfzaw6mrvkiw1zventbpqfbuxbbswmj8pu"
+ }
+]

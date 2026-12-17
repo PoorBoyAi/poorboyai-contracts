@@ -1,0 +1,20 @@
+{
+  "chainId": 8453,
+  "deployer": "0x82a7B4A83Bc92360a9183c3b8Ca770F6D9ed06ad",
+  "txs": {
+    "implementationDeploy": "0xdfa9126cf5597affa195164c1caf0315f90e753b5a13f8a55b40b0eafaa357a1",
+    "factoryDeploy": "0xbd27b357659be77e11a1f6853d93d7acdf4839b64db04d34f18b2f155edd685f"
+  },
+  "implementation": "0xcc3574B56Bb9E7DB8eE84bB71c973867a6c04412",
+  "nftFactory": "0xF4316AAFb10bEe111E5d938b4e4aDAA7cc84cc41",
+  "factoryDeployBlock": 58507666,
+  "gas": {
+    "implementationDeploy": "3166571",
+    "factoryDeploy": "712586"
+  },
+  "creationSimulation": {
+    "simulatedCollection": "0x142EC9fb88Da40C4Dceb2512cd201B217D1fA103",
+    "broadcast": false
+  },
+  "deployedAt": "2026-11-17T05:05:13.101Z"
+}

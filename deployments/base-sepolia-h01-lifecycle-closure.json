@@ -1,0 +1,37 @@
+{
+  "closed": true,
+  "closedAt": "2026-12-14T18:39:58Z",
+  "chainId": 84532,
+  "variantFactory": "0xce6b517137eABb5220Dc97faA192A197C3F4758F",
+  "presaleFactory": "0x7B2B80fEBcc6441A96A8fd966b07C6f411077caA",
+  "presaleImplementation": "0x14D0ecf6b464532F5ED7Cd069c55313863B3a9D6",
+  "cloneCodehash": "0xd23510db71808e77046d7cadf2bd88246d0b31bcfb0ac4d9e736eb725406c148",
+  "token": "0x5c0123C827a6e7e144f0c56b9246EC6cC387F128",
+  "clone": "0x563E5FD7E14D6C82af84Db644d4e23D00308c2FB",
+  "topups": [
+    {
+      "amount_eth": 0.055,
+      "at": "2026-12-14T12:37:19Z"
+    },
+    {
+      "amount_eth": 0.055,
+      "at": "2026-12-14T12:37:59Z"
+    }
+  ],
+  "txs": {
+    "fundBuyer": null,
+    "contribute": "0xded46c231481c4e9c688edb9ea015b8be2a0400b455d42eb04816b63524a00bd",
+    "finalize": "0xda207ce8532bd76c93fa7baa0981fef3d12d7ac6a3ed9b2d0ef295641654511c",
+    "claim": "0x3f629a80403ea949ee09357b0939b624e1e18786021797b2316c80867906e740",
+    "createLegitToken2": "0x55d2c9f8595999ace670ac0d7f8d172c46b9749938afb51999cb3153ac289452",
+    "deployLegitPresale2": "0xf845ca6cfb394233bc5adcb1ca4a4dfcbc1497be02a42ea0819cc47f219eafbc"
+  },
+  "receiptsVerified": {
+    "contribute": true,
+    "finalize": true,
+    "claim": true,
+    "createLegitToken2": true,
+    "deployLegitPresale2": true
+  },
+  "note": "Open leg (b2) of the H-01 addendum \u00a74: contribute -> finalize -> claim executed on the patched Sepolia stack; phase C asserted the claimed amount equals the recorded tokenAmount exactly."
+}

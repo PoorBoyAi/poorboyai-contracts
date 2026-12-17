@@ -1,0 +1,104 @@
+{
+  "chainId": 84532,
+  "route": "ps6-fixes",
+  "phase": "done",
+  "deployer": "0xAD7A299803a78c02360D04ca15F184d47CC390F1",
+  "roles": {
+    "owner": "0x7cCc8AAF59e6fF22d6657A8563EC8FffB17Ba0c7",
+    "graduator": "0xFE0312da11379e8e310a46303013a7E493845e64",
+    "recipient": "0x5f4c52E1502166674C421b3220C80F4fCd0979D7"
+  },
+  "txs": {
+    "variantFactoryDeploy": "0x2393f6a657b56f8a19ecc2ebd00bed96cef6a533b73894dce54494cb2a90c983",
+    "presaleImplementationDeploy": "0xed33b2165584140ceb6c5918935f0562f1e32c52f4c4ea8adc0817c27eaa7f52",
+    "presaleFactoryDeploy": "0x0b80a981f97e86062d340e7ba74787ec957b1775c7cb9529076deed6cc35d5e1",
+    "setPresaleFactory": "0x8bdbefa37aef5ddd6c287d286c81110deda34d1ddcdd406a591c684c074ef4cd",
+    "setGraduator": "0xd5048a715be908c27859c529d14920d6e3bee3b03a5012434d4a43e50ee41e1e",
+    "setGraduationRecipient": "0x865d924e81074330d85fb0d753ca9c4525aeba0c676978e9871c767320124857",
+    "fundOwner": "0xc4129f534b1cfda63b5b438509f2fe5f93381ae049b1b5a3e7393ecd8880adc7",
+    "fundGraduator": "0xf81da38b7c8a7b5297482219e6543bd3be498e6d8a04f30cdbcb1385bebf2a31",
+    "fundRecipient": "0xbe339ebd92340e9994be7e92074afd06ab23fe33fda5b79bc9c371481429b6f1",
+    "transferVariantOwnership": "0x5e042822d23afc7f3895d9ab9badcc62c9eac15ba854f2ff4e93a4a13df5e17e",
+    "transferPresaleFactoryOwnership": "0xbc08c57abecbd32bbe016465caab7b5beb758ee3e05986ae1e9ac5f62dc8376b",
+    "createFailureToken": "0x582ae51ee702f17920e8da89e817e891ba570d10116416e863893a88214da207",
+    "setFee900": "0xbd8befd7b0d4ff6ef2c8c38f5f24dfac0343c17dbceb8fe747dfc9b7c489bd23",
+    "deployFailureClone": "0x347037e1179e2909265d1e7ca566800283c89347a3d6b147a102e0cd4a857655",
+    "setFee300": "0x6ced763cdebc986935b342ff8f887985640a5351cf2899c4ac5e4e498b8128bf",
+    "createSuccessToken": "0x10bc87701f1b3ee9553d5f5df86846eec7c8537c8bb4be68c0941128493f4b29",
+    "deploySuccessClone": "0xcf3d8a13231eeb89e5bcf4915236916223da6bd148e0113ac9e90fda42d995f8",
+    "fundBuyer1": "0xdfe5b8d310735c7c91da7a7d9ca00aebcf8cb4593f9026c1765b76428ca07614",
+    "fundBuyer2": "0xf554eb6971d2bf3fe31e8c0b0613d29d3052b4ff75bfe48dd49e474483260a99",
+    "contributeBuyer1": "0xb186b8959bcb037becdf04720f0e1d711ca1d61bcd61c30f8c30e0aa5c04d85a",
+    "contributeBuyer2": "0x5f45c28d786d404dc9c138a740135017ae5c6545aecdd299123c1648d390d091",
+    "fundFailureBuyer": "0x9f737cfcac8f67d5e633322defc4ad6aa6839b9ab76259bbe9d3f8d06a445e41",
+    "contributeFailureBuyer": "0x4a01fc7f2a719ef85a306ad6f005e69925bba69c55e79756a95f6342188a67bf",
+    "finalizeSuccess": "0xc5fab49b610d19c940e174df6884710d80f607e8cbdd720c3b5f495a3e75cfe9",
+    "curveBuy": "0xfce4ce22bddf2454a883d3b6d14d2ea17597a8e8e1e14064d51eb1d05a857302",
+    "graduate": "0xeb3c54f5e14e5e505035195ddc3854d9f1b84cf9e0c64f511386b0f5ee0363a0",
+    "releaseSuccess": "0x05acfbffb6f11152ca55a65991a5dfbd225f42bfe4337a8d9616c7eeebe8468c",
+    "claimbuyer1": "0xa9954db03ed1720bbc9f5fd20c920c50cd669a08e6124823f48bd1fbbc12128e",
+    "claimbuyer2": "0xd33fc72b67a40fe00c3ac2fe56e121d5eead608bab65fd3d87676bbb0e33a555",
+    "claimCreatorRaise": "0x13fe35a35b38af63784c38c3ab80d99ae576dcc946ea15749f36ba4a4ad42b46",
+    "claimPlatformFees": "0xec6aae0b050a19cf149d65605bb5037be1c5c30060a7e25893b89cd7639e3ddd",
+    "finalizeFailure": "0x47aae153be4c16a624c4d74363007e0631422b5d014a0c55a14470b48e0bc52c",
+    "refundFailureBuyer": "0x2903b90b7199b8427632f31f7d821c62048f142ff2a81ddec347270c7beb578d",
+    "sweep-ps6-success-buyer1.key": "0xb7fef0dfc5536c40120c56b92dc698d6834694a9fdac8d539f33a05c8104767c",
+    "sweep-ps6-success-buyer2.key": "0xe20d787c22f76e26d0da4cf68f4e0013ffe75402a4932a952dd827f6e2888d65",
+    "sweep-ps6-failure-buyer.key": "0x14e3c72861b8963330e15928ca74602bc689ae2021f676a6939a59f39845f631"
+  },
+  "variantFactory": "0xb9Db9dCa544dC4D063b6d211726A5EF84779BFC8",
+  "presaleImplementation": "0x274F0A37D84598a97BF7208F26858731557c9f1C",
+  "presaleFactory": "0xE1be5f4A57d5cBf808e5D6e687ee0201e7B6e58C",
+  "implementationBytecodeMatchesLocalCompile": true,
+  "roleChecks": {
+    "variantOwnerIsOwnerKey": true,
+    "presaleFactoryOwnerIsOwnerKey": true,
+    "graduatorIsGraduatorKey": true,
+    "recipientIsRecipientKey": true,
+    "ownerNotMaster": true,
+    "ownerNotDeployer": true,
+    "threeKeysDistinct": true
+  },
+  "window": {
+    "startTime": "1794207368",
+    "endTime": "1794210968",
+    "startISO": "2026-11-09T06:56:08.000Z",
+    "endISO": "2026-11-09T07:56:08.000Z"
+  },
+  "failureToken": "0xf79CDC7c9422E1a85b6AcDB1F68E9A3672e49a30",
+  "f9LiveProof": {
+    "wrongFeeReverted": true,
+    "wrongFeeReason": "execution reverted: PBPresaleFactory: config hash mismatch",
+    "presaleOfAfterWrongFee": "0x0000000000000000000000000000000000000000"
+  },
+  "failureClone": "0x9efB51c637f8e224fA84a07bC0A83a21CEFd1EeD",
+  "f9CloneChecks": {
+    "cloneFeeBps300": true,
+    "cloneConfigHashMatches": true,
+    "factoryLocked": true
+  },
+  "successToken": "0x92d92e6825aB671F1d315CE65c55977203700EC4",
+  "successClone": "0xFbD69Ec05B720Cac0CcB27C0a45e35edB4EF03BF",
+  "buyers": {
+    "successBuyer1": "0xdD21DC6e697Bc1782C65AbeD05538d4B9047A56f",
+    "successBuyer2": "0x475e4366E635A886f57EEfd673F038fe3BD78A73",
+    "failureBuyer": "0x5c94820F856E45D203CF8d17Fd703928Bdc3401d",
+    "failureBuyerFunded": true,
+    "failureBuyerFundingNote": "NOT funded in phase 1 — deployer balance cannot cover both raises; phase 2 funds 0.001 IF a faucet drip lands, else the failure leg is reported blocked-on-faucet."
+  },
+  "failureLeg": {
+    "funded": true,
+    "reason": "faucet drip present (or balance allowed)",
+    "done": true
+  },
+  "graduationPayout": {
+    "tx": "0xeb3c54f5e14e5e505035195ddc3854d9f1b84cf9e0c64f511386b0f5ee0363a0",
+    "calledBy": "graduator key 0xFE0312da11379e8e310a46303013a7E493845e64",
+    "recipientEthBefore": "20000000000000",
+    "recipientEthAfter": "10362500000000000",
+    "recipientEthReceived": "10342500000000000",
+    "recipientTokensBefore": "0",
+    "recipientTokensAfter": "971917929925208325160325567",
+    "graduatorEthUnchanged": "48664705999816"
+  }
+}
